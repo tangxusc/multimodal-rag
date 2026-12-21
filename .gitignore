@@ -1,0 +1,9 @@
+.venv/
+.qdrant_local/
+sample_data/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.coverage
+.workbuddy/
